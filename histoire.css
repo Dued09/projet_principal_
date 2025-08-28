@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.aligne{
+    display: flex;
+}
+
+#position{
+    margin-top: 50px;
+    margin-left: 70px;
+}
+header{
+    margin-bottom:40px;
+    color: black;
+    text-shadow: 4px 4px 4px #aaa;
+}
+video{
+    width: 20%;
+    height: auto;
+}
+#espace{
+    margin-left: 30%;
+    text-decoration:underline;
+    margin-bottom: 1%;
+}
+.pose{
+    margin-left: 10%;
+    margin-bottom: 1%;
+}
+.weight{
+    flood-opacity: 10%;
+    font-weight: 100;
+    margin-bottom: 1.9%;
+    margin-left: 20px;
+}
+.modif{
+    text-decoration: none;
+    background-color: darkgreen;
+    border-radius: 10px;
+    padding: 15px;
+    margin-left: 80%;
+    color: ghostwhite;
+    transition: 0.4s;
+}
+main{
+    margin-bottom: 50px;
+}
+.modif:hover{
+    background-color: rgb(90, 182, 90);
+}

@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.aligne{
+    display: flex;
+}
+
+#position{
+    margin-top: 50px;
+    margin-left: 70px;
+}
+header{
+    margin-bottom:40px;
+    color: black;
+    text-shadow: 4px 4px 4px #aaa;
+}
+video{
+    width: 20%;
+    height: auto;
+}
+#espace{
+    margin-left: 30%;
+    text-decoration:underline;
+    margin-bottom: 1%;
+}
+.pose{
+    margin-left: 10%;
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+.weight{
+    flood-opacity: 10%;
+    font-weight: 100;
+    margin-bottom: 1.9%;
+    margin-left: 20px;
+}
+.modif{
+    text-decoration: none;
+    background-color: darkgreen;
+    border-radius: 10px;
+    padding: 15px;
+    margin-left: 80%;
+    color: ghostwhite;
+    transition: 0.4s;
+}
+main{
+    margin-bottom: 50px;
+}
+.modif:hover{
+    background-color: rgb(90, 182, 90);
+}
+main ul{
+    margin-top: 10px;
+}
+.taille{
+    width: 250px;
+    height: 200px;
+    border-radius: 5%;
+    margin-top: 20px;
+}
+.esp{
+    margin-left: 80px;
+    margin-bottom: 20px;
+}
+.abc{
+    font-weight: bold;
+}
+.espa{
+    margin-left: 30%;
+}
+.mod{ 
+    text-decoration: none;
+    background-color: darkgreen;
+    border-radius: 10px;
+    margin-left: 40%;
+    padding: 15px;
+    color: ghostwhite;
+    transition: 0.4s;
+}
+.mod:hover{
+    background-color: rgb(90, 182, 90);
+}
+.es{
+    margin-left: 17%;
+    margin-bottom: 30px;
+}
+.weigh{
+    flood-opacity: 10%;
+    font-weight: 100;
+    margin-bottom: 1.9%;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.tail{
+    width: 250px;
+    height: 200px;
+    border-radius: 5%;
+    margin-top: 10px;
+
+}
+.ed{
+    margin-left: 38%;
+    margin-bottom: 30px;
+}
+main li {
+    padding-bottom: 15px;
+}
+.ede{
+    margin-left: 34%;
+}
